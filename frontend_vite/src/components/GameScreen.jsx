@@ -21,10 +21,13 @@ function oppositeDir(a, b) {
 }
 
 function keyToDirPlayer1(key) {
-  if (key === 'w' || key === 'W') return DIRS.up
-  if (key === 's' || key === 'S') return DIRS.down
-  if (key === 'a' || key === 'A') return DIRS.left
-  if (key === 'd' || key === 'D') return DIRS.right
+  // Player 1 controls:
+  // - WASD (case-insensitive)
+  // - Arrow keys (for solo mode convenience)
+  if (key === 'w' || key === 'W' || key === 'ArrowUp') return DIRS.up
+  if (key === 's' || key === 'S' || key === 'ArrowDown') return DIRS.down
+  if (key === 'a' || key === 'A' || key === 'ArrowLeft') return DIRS.left
+  if (key === 'd' || key === 'D' || key === 'ArrowRight') return DIRS.right
   return null
 }
 
