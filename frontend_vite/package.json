@@ -1,22 +1,26 @@
 {
-  "name": "vite",
+  "name": "retro-snake-xenzia",
   "private": true,
-  "version": "0.0.0",
+  "version": "0.1.0",
   "type": "module",
   "scripts": {
     "dev": "vite dev",
     "build": "vite build",
     "preview": "vite preview"
   },
+  "dependencies": {
+    "@eslint/js": "^9.24.0",
+    "react": "^17.0.2",
+    "react-dom": "^17.0.2"
+  },
   "devDependencies": {
+    "@types/react": "^17.0.88",
+    "@types/react-dom": "^17.0.26",
     "@typescript-eslint/eslint-plugin": "^8.29.1",
     "@typescript-eslint/parser": "^8.29.1",
+    "@vitejs/plugin-react": "^4.3.4",
     "eslint-plugin-import": "^2.31.0",
     "eslint-plugin-react": "^7.37.5",
     "vite": "^6.2.0"
-  },
-  "dependencies": {
-    "@eslint/js": "^9.24.0",
-    "save-dev": "^0.0.1-security"
   }
 }

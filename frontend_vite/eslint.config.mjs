@@ -37,6 +37,11 @@ export default [
     languageOptions: {
       globals: {
         document: "readonly",
+        fetch: "readonly",
+        window: "readonly",
+        performance: "readonly",
+        requestAnimationFrame: "readonly",
+        cancelAnimationFrame: "readonly",
       },
     },
   },
